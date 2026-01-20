@@ -1,0 +1,21 @@
+{
+  "name": "acstd-jenkins",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9",
+    "allure": "^3.0.1"
+  },
+  "dependencies": {
+    "-": "^0.0.1",
+    "playwright": "^1.57.0",
+    "xlsx": "^0.18.5"
+  }
+}
